@@ -1,30 +1,29 @@
 <!DOCTYPE html>
 <!--
-  着こなしから選ぶブランド記事のひな形 v2（練習用・公開しない）2026-12-15
-  白と黒が基本の、写真を大きく見せる雑誌風。
-  並び：コーデ写真 → 悩み別の選び方 → ブランドカード → 比べる表 → よくある質問
-  ・【 】で囲んだ所を書きかえて使う。
+  着こなしから選ぶブランド記事 v3（下書き）
+  ・【 】は未確定。【要確認】は調べた値だが公開前に公式で確かめ直す所。どちらも残ったまま公開しない。
   ・「PR」の表示と運営者（MONO-MART）の表記は消さない（景品表示法のステマ規制で必須）。
-  ・他社ブランドの写真・文章は勝手に使わない。事実は公式サイトで確かめて書く。
-  ・公開と運用は山際さん側。公開前に「はじめに_公開前チェック」を見る。
+  ・公開前にこのコメントは消す。
 -->
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ===== SEO：検索結果に出る部分 ===== -->
-<!-- タイトル：検索してほしい言葉を前に。32文字前後まで -->
+
 <title>20代・30代前半のメンズ服、どこで買う？着こなしから選ぶブランドガイド | 【サイト名】</title>
-<!-- 説明文：検索結果でタイトルの下に出る文。120文字前後 -->
 <meta name="description" content="20代・30代前半のメンズに向けて、コーデの写真からブランドを選べるガイド。細く見せたい・きれいめにしたい・予算をおさえたい、の悩み別に、合うブランドと価格の目安をまとめました。">
 <link rel="canonical" href="https://【サイトのURL】/mens-brand-guide/">
+<link rel="icon" href="/favicon.ico">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="【サイト名】">
+<meta property="og:url" content="https://【サイトのURL】/mens-brand-guide/">
 <meta property="og:title" content="着こなしから選ぶ、20代・30代前半のメンズブランドガイド">
 <meta property="og:description" content="コーデの写真と悩み別に選べるブランドガイド。">
 <meta property="og:image" content="https://【サイトのURL】/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-<!-- 検索エンジン向けの「記事の情報」と「よくある質問」。運営者＝MONO-MART -->
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,8 +31,11 @@
     {
       "@type": "Article",
       "headline": "20代・30代前半のメンズ服、どこで買う？着こなしから選ぶブランドガイド",
-      "datePublished": "2026-12-15",
-      "dateModified": "2026-12-15",
+      "image": "https://【サイトのURL】/img/ogp.jpg",
+      "url": "https://【サイトのURL】/mens-brand-guide/",
+      "mainEntityOfPage": "https://【サイトのURL】/mens-brand-guide/",
+      "datePublished": "【公開日 YYYY-MM-DD】",
+      "dateModified": "【公開日 YYYY-MM-DD】",
       "author": { "@type": "Organization", "name": "株式会社MONO-MART" },
       "publisher": { "@type": "Organization", "name": "株式会社MONO-MART" }
     },
@@ -41,85 +43,80 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "通販で服を買うとき、サイズはどう選べばいい？",
-          "acceptedAnswer": { "@type": "Answer", "text": "【答え】" } },
+          "acceptedAnswer": { "@type": "Answer", "text": "表示のS・M・Lより、商品ページの実寸（身幅・着丈・袖丈、パンツならウエスト・股下・わたり幅）を見て選びます。手持ちの服で「ちょうどいい」と思う1枚を平らに置いて同じ所を測り、数字を比べると失敗が減ります。ゆったりした形の服は、いつものサイズのままで大きめに着られることが多いです。" } },
         { "@type": "Question", "name": "全身そろえるといくらくらい？",
-          "acceptedAnswer": { "@type": "Answer", "text": "【答え】" } }
+          "acceptedAnswer": { "@type": "Answer", "text": "ブランドによって大きく変わります。Parts Lab.でそろえる場合、ニット5,500円とスラックス5,940円で11,440円、冬はショートコート13,200円を足して24,640円が目安です（靴をのぞく・通常価格・税込）。UNIQLOやGUはさらに安く、セレクトショップのオリジナルはニット1枚で1万円をこえることが多いです。" } },
+        { "@type": "Question", "name": "黒やグレーばかりだと地味にならない？",
+          "acceptedAnswer": { "@type": "Answer", "text": "色を増やすより、素材と形で差をつけるのがおすすめです。ざっくり編んだニットやコーデュロイのように表面に凹凸がある素材を1つ入れる、上はゆったり・下は太めなど形に強弱をつける、の2つで、同じ黒でものっぺりしにくくなります。" } }
       ]
     }
   ]
 }
 </script>
 
-<!-- 文字（Googleフォント）。ネットにつながっていないときは普段の文字で表示される -->
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Archivo:wght@500;800&display=swap" rel="stylesheet">
 
+
+<!-- 計測タグ（GA4／GTM）はここに入れる：【計測タグ】 -->
+
+
 <style>
-/* =========================================================
-   色と文字（白と黒が基本。差し色は1つだけ）
-   ========================================================= */
 :root {
-  --ink: #111;          /* 文字・線 */
-  --sub: #6f6f6f;       /* 注記・キャプション */
-  --line: #e4e4e4;      /* 細い罫線 */
-  --paper: #fff;        /* 背景 */
-  --soft: #f5f5f3;      /* 薄い面 */
-  --accent: #c8102e;    /* 差し色（PRのしるし・自社の印だけに使う） */
-  --en: "Archivo", "Helvetica Neue", Arial, sans-serif;           /* 英字 */
-  --jp: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;  /* 日本語 */
+  --ink: #111;
+  --sub: #6f6f6f;
+  --line: #e4e4e4;
+  --paper: #fff;
+  --soft: #f5f5f3;
+  --accent: #c8102e;
+  --en: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --jp: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
 }
-* { box-sizing: border-box; min-width: 0; }
+{ box-sizing: border-box; min-width: 0; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.9 var(--jp); overflow-x: clip; }
 img { display: block; width: 100%; height: auto; }
 a { color: inherit; }
 .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 .narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
 
-/* =========================================================
-   上の帯：ロゴだけのシンプルな形
-   ========================================================= */
+
 .site-header { border-bottom: 1px solid var(--ink); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
 .logo { font: 800 22px/1 var(--en); letter-spacing: .04em; text-decoration: none; }
 .site-header nav a { font-size: 13px; text-decoration: none; margin-left: 24px; }
 
-/* =========================================================
-   表紙（写真を大きく。タイトルは写真の下）
-   ========================================================= */
+
 .cover { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 4px; margin-top: 4px; }
 .cover img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%; height: 100%; }
-.cover img:first-child { grid-row: span 1; }
 .headline { padding: 40px 0 8px; }
 .headline .kicker { font: 500 13px/1 var(--en); letter-spacing: .02em; color: var(--sub); }
 h1 { font-weight: 900; font-size: clamp(24px, 3.4vw, 38px); word-break: keep-all; overflow-wrap: anywhere; line-height: 1.25; margin: 14px 0 18px; letter-spacing: .01em; }
 .byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--sub); }
-/* PRの表示：消さない・小さくしすぎない */
 .pr { display: flex; gap: 10px; align-items: flex-start; margin: 22px 0 0; padding: 12px 14px; border: 1px solid var(--ink); font-size: 13px; line-height: 1.7; }
 .pr b { flex: none; background: var(--accent); color: #fff; font: 800 11px/1 var(--en); padding: 5px 7px; letter-spacing: .06em; }
 .lede { font-size: 18px; line-height: 2; margin: 36px 0 0; }
 
-/* =========================================================
-   見出し（大きな太字＋細い線。帯や色の面は使わない）
-   ========================================================= */
+
 section { padding: 72px 0 0; }
 h2 { font-weight: 900; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.4; margin: 0 0 8px; padding-top: 18px; border-top: 3px solid var(--ink); }
 .h2-sub { color: var(--sub); font-size: 14px; margin: 0 0 28px; }
 h3 { font-weight: 700; font-size: 19px; line-height: 1.5; margin: 0 0 6px; }
 
-/* =========================================================
-   1. コーデの写真（3つ並び。下に使った服と価格）
-   ========================================================= */
+
+/* 1. コーデ */
 .looks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.look { margin: 0; }
 .look img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 15%; }
 .look figcaption { padding-top: 10px; font-size: 13px; line-height: 1.7; }
 .look figcaption b { display: block; font-size: 15px; margin-bottom: 4px; }
 .look ul { list-style: none; margin: 0; padding: 0; color: var(--sub); }
 .look li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--line); padding: 3px 0; }
 .look li span:last-child { color: var(--ink); white-space: nowrap; }
+.look .total { display: flex; justify-content: space-between; padding-top: 6px; font-weight: 700; }
 
-/* =========================================================
-   2. 悩み別の選び方（大きな問い→答え→おすすめ）
-   ========================================================= */
+
+/* 2. 悩み */
 .worries { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--ink); }
 .worry { padding: 22px 22px 24px 0; border-bottom: 1px solid var(--line); }
 .worry + .worry { padding-left: 22px; border-left: 1px solid var(--line); }
@@ -128,18 +125,15 @@ h3 { font-weight: 700; font-size: 19px; line-height: 1.5; margin: 0 0 6px; }
 .worry .to { font-size: 13px; font-weight: 700; }
 .worry .to::before { content: "→ "; }
 
-/* =========================================================
-   3. ブランドカード（写真が左、説明が右。交互に入れかえ）
-   ========================================================= */
+
+/* 3. ブランド（自社：写真あり） */
 .brand { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 40px 0; border-bottom: 1px solid var(--line); }
-.brand:nth-of-type(even) .pic { order: 2; }
 .brand .pic { display: grid; grid-template-columns: 2fr 1fr; gap: 4px; aspect-ratio: 5 / 4; }
 .brand .pic img { object-fit: cover; object-position: center 20%; height: 100%; min-height: 0; }
 .brand .pic .stack { display: grid; grid-template-rows: 1fr 1fr; gap: 4px; min-height: 0; }
-.brand .ph { aspect-ratio: 4 / 3; background: var(--soft); display: grid; place-items: center; color: var(--sub); font-size: 13px; }
-.brand .name { font: 800 30px/1.1 var(--en); margin: 0; }
-.brand .kana { font-size: 13px; color: var(--sub); margin: 4px 0 14px; }
-.brand .ours { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: 1px 6px; margin-left: 8px; vertical-align: middle; }
+.name { font: 800 30px/1.1 var(--en); margin: 0; }
+.kana { font-size: 13px; color: var(--sub); margin: 4px 0 14px; }
+.ours { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: 1px 6px; margin-left: 8px; vertical-align: middle; }
 .facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; font-size: 14px; margin: 16px 0; padding: 12px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
 .facts dt { color: var(--sub); }
 .facts dd { margin: 0; }
@@ -147,28 +141,34 @@ h3 { font-weight: 700; font-size: 19px; line-height: 1.5; margin: 0 0 6px; }
 .fit b { margin-right: 6px; }
 .cta { display: inline-block; padding: 13px 22px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; }
 .cta::after { content: "  →"; }
-.cta.line { background: none; color: var(--ink); border: 1px solid var(--ink); }
+.cta.line { background: none; color: var(--ink); border: 1px solid var(--ink); padding: 10px 18px; font-size: 13px; }
 
-/* 自社商品の小さな並び */
+
 .minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; }
 .mini { text-decoration: none; font-size: 12px; line-height: 1.5; }
 .mini img { aspect-ratio: 5 / 6; object-fit: cover; margin-bottom: 6px; }
 .mini b { display: block; font-size: 14px; }
 
-/* =========================================================
-   4. 比べる表（後ろに置く。罫線は横だけ）
-   ========================================================= */
+
+/* 3. ブランド（他社：写真なし・2列） */
+.others-head { font-weight: 700; font-size: 15px; margin: 56px 0 0; padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
+.other { padding: 32px 0; border-bottom: 1px solid var(--line); }
+.other .name { font-size: 24px; }
+.other p { font-size: 15px; margin: 0; }
+
+
+/* 4. 表 */
 .scroll { overflow-x: auto; }
-table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 14px; }
+table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
 th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 thead th { font-size: 12px; color: var(--sub); font-weight: 500; border-bottom: 2px solid var(--ink); }
 tbody th { font-weight: 700; white-space: nowrap; }
 tr.me th, tr.me td { background: var(--soft); }
 .note { font-size: 12px; color: var(--sub); margin: 10px 0 0; }
 
-/* =========================================================
-   5. よくある質問（押すと開く）
-   ========================================================= */
+
+/* 5. FAQ */
 details { border-bottom: 1px solid var(--line); }
 summary { cursor: pointer; list-style: none; padding: 18px 32px 18px 0; font-weight: 700; position: relative; }
 summary::-webkit-details-marker { display: none; }
@@ -176,28 +176,24 @@ summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font: 
 details[open] summary::after { content: "−"; }
 details p { margin: 0 0 18px; font-size: 15px; }
 
-/* =========================================================
-   書いた人・下の帯（運営者の表記：消さない）
-   ========================================================= */
+
 .author { margin: 72px 0 0; padding: 24px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); font-size: 14px; }
 .author b { display: block; font-size: 15px; margin-bottom: 4px; }
 .site-footer { margin-top: 80px; background: var(--ink); color: #bbb; font-size: 12px; padding: 40px 0; }
 .site-footer .logo { color: #fff; display: inline-block; margin-bottom: 14px; }
 .site-footer a { color: #fff; margin-right: 18px; }
 
-/* =========================================================
-   スマホ
-   ========================================================= */
+
 @media (max-width: 760px) {
   .wrap, .narrow { padding: 0 16px; }
   .site-header nav { display: none; }
   .cover { grid-template-columns: 1.4fr 1fr; }
   .cover img:nth-child(3) { display: none; }
-  .looks, .worries { grid-template-columns: minmax(0, 1fr); }
+  .looks, .worries, .others { grid-template-columns: minmax(0, 1fr); }
   .worry, .worry + .worry { padding: 18px 0; border-left: 0; }
   .brand { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 28px 0; }
-  .brand:nth-of-type(even) .pic { order: 0; }
   .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .other { padding: 24px 0; }
   .lede { font-size: 16px; }
   h1 { font-size: 22px; }
   section { padding-top: 56px; }
@@ -206,15 +202,16 @@ details p { margin: 0 0 18px; font-size: 15px; }
 </head>
 <body>
 
+
 <header class="site-header">
   <div class="wrap">
-    <a class="logo" href="/">【SITE NAME】</a>
+    <a class="logo" href="/">【サイト名】</a>
     <nav><a href="/">記事一覧</a><a href="/about/">運営者情報</a><a href="/policy/">編集方針・広告について</a></nav>
   </div>
 </header>
 
+
 <main>
-  <!-- ===== 表紙：写真を大きく ===== -->
   <div class="wrap">
     <div class="cover">
       <img src="img/PARco949_8.jpg" alt="黒のショートコートを着た男性">
@@ -223,73 +220,77 @@ details p { margin: 0 0 18px; font-size: 15px; }
     </div>
   </div>
 
+
   <article class="narrow">
     <div class="headline">
       <div class="kicker">MEN'S BRAND GUIDE ／ 20代・30代前半</div>
-      <!-- 見出しは1ページに1つだけ（h1）。検索してほしい言葉を前に -->
       <h1>20代・30代前半のメンズ服、どこで買う？<br>着こなしから選ぶブランドガイド</h1>
-      <div class="byline"><span>【SITE NAME】編集部</span><span>公開 2026.12.15</span><span>更新 2026.12.15</span></div>
-      <!-- PRの表示：消さない -->
-      <div class="pr"><b>PR</b><span>この記事には広告（PR）が含まれています。記事は株式会社MONO-MART（Parts Lab.の運営会社）が作成しています。</span></div>
+      <div class="byline"><span>【サイト名】編集部</span><span>公開 【公開日】</span><span>更新 【公開日】</span></div>
+      <div class="pr"><b>PR</b><span>この記事には広告（PR）が含まれています。記事は、紹介しているブランドの1つ「Parts Lab.」を運営する株式会社MONO-MARTが作成しています。</span></div>
     </div>
-    <p class="lede">【導入。例：ブランドの名前から探すより、「こういう格好がしたい」から選ぶほうが失敗しません。この記事では、コーデの写真と、よくある悩みから、自分に合うブランドを見つけられるようにまとめました。】</p>
+    <p class="lede">服を買うとき、ブランドの名前から探すと、結局いつもと同じ店で同じような服を選びがちです。この記事では逆に、「こういう格好がしたい」「ここが悩み」から選べるように、コーデの写真と、よくある3つの悩みから、合うブランドをまとめました。手ごろな定番からセレクトショップまで9ブランドを、価格とサイズの目安つきで並べています。</p>
   </article>
 
-  <!-- ===== 1. コーデの写真 ===== -->
+
+  <!-- 1. コーデ -->
   <section class="wrap" id="looks">
     <h2>まずは、着こなしから。</h2>
-    <p class="h2-sub">【この記事で紹介するブランドの服で組んだコーデ。気になる格好から読んでください。】</p>
+    <p class="h2-sub">この記事で紹介するブランドの服で組んだコーデです。気になる格好から読んでください。価格は通常価格（税込）。</p>
     <div class="looks">
-      <figure class="look" style="margin:0">
+      <figure class="look">
         <img src="img/PARjk1403_8.jpg" alt="黒のテーラードジャケットのコーデ">
-        <figcaption><b>【コーデ名：例 黒のジャケットで、きれいめに】</b>
-          <ul><li><span>ジャケット（Parts Lab.）</span><span>8,910円</span></li><li><span>パンツ（Parts Lab.）</span><span>5,940円</span></li></ul>
+        <figcaption><b>黒のジャケットで、きれいめに</b>
+          <ul><li><span>ジャケット（Parts Lab.）</span><span>8,910円</span></li><li><span>【パンツの商品名】（Parts Lab.）</span><span>5,940円</span></li></ul>
+          <div class="total"><span>合計</span><span>14,850円</span></div>
         </figcaption>
       </figure>
-      <figure class="look" style="margin:0">
+      <figure class="look">
         <img src="img/PARpt1717_5.jpg" alt="フレアデニムのコーデ">
-        <figcaption><b>【コーデ名：例 色の落ちたデニムで、ゆるく】</b>
-          <ul><li><span>デニム（Parts Lab.）</span><span>6,600円</span></li><li><span>カーディガン（Parts Lab.）</span><span>7,480円</span></li></ul>
+        <figcaption><b>色の落ちたデニムで、ゆるく</b>
+          <ul><li><span>デニム（Parts Lab.）</span><span>6,600円</span></li><li><span>ローゲージ クルーネックカーディガン（Parts Lab.）</span><span>7,480円</span></li></ul>
+          <div class="total"><span>合計</span><span>14,080円</span></div>
         </figcaption>
       </figure>
-      <figure class="look" style="margin:0">
+      <figure class="look">
         <img src="img/PARpt1926_17.jpg" alt="コーデュロイパンツのコーデ">
-        <figcaption><b>【コーデ名：例 冬はコーデュロイで、あたたかく】</b>
-          <ul><li><span>コーデュロイパンツ（Parts Lab.）</span><span>6,930円</span></li><li><span>【他社の服を入れるならここ】</span><span>【　】</span></li></ul>
+        <figcaption><b>冬はコーデュロイで、あたたかく</b>
+          <ul><li><span>ベロアコーデュロイパンツ（Parts Lab.）</span><span>6,930円</span></li><li><span>【写真のトップスの商品名・ブランド】</span><span>【価格】</span></li></ul>
         </figcaption>
       </figure>
     </div>
   </section>
 
-  <!-- ===== 2. 悩み別の選び方 ===== -->
+
+  <!-- 2. 悩み -->
   <section class="wrap" id="worries">
     <h2>悩みから選ぶ。</h2>
     <p class="h2-sub">よくある3つの悩みと、それに合うブランド。</p>
     <div class="worries">
       <div class="worry">
-        <p class="q">【悩み①：例 細身のパンツが似合わない】</p>
-        <p>【答え。例：太めのパンツに、短めの上を合わせると、足が長く見えます。】</p>
-        <div class="to">Parts Lab.／【ブランド名】</div>
+        <p class="q">細身のパンツが似合わない</p>
+        <p>無理に細くせず、太めのパンツに、丈が短めかゆったりした上を合わせると、足が長く見えます。センタープレスの入ったスラックスなら、太くてもだらしなく見えません。</p>
+        <div class="to">Parts Lab.／GU</div>
       </div>
       <div class="worry">
-        <p class="q">【悩み②：例 きれいめにすると老けて見える】</p>
-        <p>【答え】</p>
-        <div class="to">【ブランド名】／【ブランド名】</div>
+        <p class="q">きれいめにすると老けて見える</p>
+        <p>形をかっちりさせすぎるのが原因のことが多いです。ジャケットやスラックスを少しゆったりした形で選び、中はシャツではなくニットやカットソーにすると、年相応の軽さが出ます。</p>
+        <div class="to">Parts Lab.／UNITED TOKYO</div>
       </div>
       <div class="worry">
-        <p class="q">【悩み③：例 全身1万円台におさえたい】</p>
-        <p>【答え】</p>
-        <div class="to">【ブランド名】／Parts Lab.</div>
+        <p class="q">全身1万円台におさえたい</p>
+        <p>お金をかけるのはパンツと、いちばん外に着る1枚だけ。インナーは手ごろな定番で十分です。たとえばParts Lab.のニットとスラックスなら、2点で11,440円です。</p>
+        <div class="to">UNIQLO／Parts Lab.</div>
       </div>
     </div>
   </section>
 
-  <!-- ===== 3. ブランドカード ===== -->
+
+  <!-- 3. ブランド -->
   <section class="wrap" id="brands">
     <h2>ブランドを知る。</h2>
-    <p class="h2-sub">【この記事で紹介するブランドの数：例 9ブランド】。写真と、どんな人に合うか。</p>
+    <p class="h2-sub">9ブランドを、どんなブランドか、どんな人に合うかで紹介します。</p>
 
-    <!-- ここから1ブランド分。複製して増やす（写真の左右は自動で入れかわる） -->
+
     <div class="brand">
       <div class="pic">
         <img src="img/PARjk1423_8.jpg" alt="黒のダウンジャケットを着た男性">
@@ -301,90 +302,203 @@ details p { margin: 0 0 18px; font-size: 15px; }
       <div class="text">
         <p class="name">Parts Lab.<span class="ours">自社ブランド</span></p>
         <p class="kana">パーツラボ</p>
-        <p>【どんなブランドか2〜3行。例：定番のニットやスラックスを、少しゆったりした形で出しているメンズブランド。黒・グレーが中心で、全身の色をまとめやすい。】</p>
+        <p>ニット、スラックス、デニム、コートといった定番を、少しゆったりした形で出しているメンズブランド。黒とグレーが中心なので、全身の色をまとめやすいです。パンツは5,000円台〜6,000円台が中心で、ZOZOTOWNで買えます。</p>
         <dl class="facts">
           <dt>運営</dt><dd>株式会社MONO-MART</dd>
-          <dt>価格の目安</dt><dd>ロンT 3,960円／ニット 5,500円／スラックス 5,940円</dd>
-          <dt>サイズ</dt><dd>【S〜XL】</dd>
+          <dt>価格の目安</dt><dd>ロンT 3,960円／ニット 5,500円／スラックス 5,940円／ショートコート 13,200円</dd>
+          <dt>サイズ</dt><dd>S〜L（商品による）【要確認】</dd>
           <dt>買える所</dt><dd>ZOZOTOWN</dd>
         </dl>
-        <p class="fit"><b>合う人</b>【例：黒やグレーで、落ち着いた格好をしたい人】</p>
-        <a class="cta" href="【ZOZOのブランドページURL】">ZOZOTOWNで見る</a>
-      </div>
-    </div>
-    <!-- 1ブランド分ここまで -->
-
-    <div class="brand">
-      <div class="pic" style="display:block;aspect-ratio:auto"><div class="ph">【写真：使ってよい写真だけ。無ければ写真なしでよい】</div></div>
-      <div class="text">
-        <p class="name">UNIQLO</p>
-        <p class="kana">ユニクロ</p>
-        <p>【どんなブランドか。公式サイトで確かめた事実だけ書く。】</p>
-        <dl class="facts">
-          <dt>運営</dt><dd>【公式で確認】</dd>
-          <dt>価格の目安</dt><dd>【公式で確認】</dd>
-          <dt>サイズ</dt><dd>【公式で確認】</dd>
-        </dl>
-        <p class="fit"><b>合う人</b>【　】</p>
-        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+        <p class="fit"><b>合う人</b>黒やグレーで、落ち着いた格好をしたい人。太めのパンツをはきたい人。</p>
+        <a class="cta" href="https://zozo.jp/brand/partslab/">ZOZOTOWNで見る</a>
       </div>
     </div>
 
-    <!-- Parts Lab.の商品をもう少し見せる -->
+
     <div class="minis">
       <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARkn1128_18.jpg" alt="ベーシックニットプルオーバー">ベーシックニットプルオーバー<b>5,500円</b></a>
       <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARpt1719_8.jpg" alt="ベーシックバギースラックス">ベーシックバギースラックス<b>5,940円</b></a>
       <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARco949_8.jpg" alt="ウールメルトンショートコート">ウールメルトンショートコート<b>13,200円</b></a>
       <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARcd964_14.jpg" alt="ローゲージ クルーネックカーディガン">ローゲージ クルーネックカーディガン<b>7,480円</b></a>
     </div>
-    <p class="note">Parts Lab.の価格は通常価格（税込）。公開前にZOZOTOWNの表示で確かめる。</p>
+    <p class="note">Parts Lab.の価格は通常価格（税込）。セール中は表示が変わります。</p>
+
+
+    <p class="others-head">ほかの8ブランド</p>
+    <div class="others">
+
+
+      <div class="other">
+        <p class="name">UNIQLO</p>
+        <p class="kana">ユニクロ</p>
+        <p>ニットやシャツ、パンツなど基本の服を手ごろな価格でそろえられる定番。サイズの幅が広く、XSから4XLまで出ている商品が多いです。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社ユニクロ（ファーストリテイリング）</dd>
+          <dt>価格の目安</dt><dd>ニット 2,990円〜3,990円</dd>
+          <dt>サイズ</dt><dd>XS〜4XL（商品による）</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>インナーや無地の服を安くそろえたい人。大きいサイズが必要な人。</p>
+        <a class="cta line" href="https://www.uniqlo.com/jp/ja/men/">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">GU</p>
+        <p class="kana">ジーユー</p>
+        <p>ユニクロと同じグループで、より価格をおさえ、流行の形を早めに取り入れるブランド。太めのパンツや短め丈のトップスが手に入りやすいです。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社ジーユー（ファーストリテイリング）</dd>
+          <dt>価格の目安</dt><dd>ニット 1,990円〜2,990円</dd>
+          <dt>サイズ</dt><dd>XS〜3XL（一部はオンライン限定）</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>流行の形を、まず安く試してみたい人。</p>
+        <a class="cta line" href="https://www.gu-global.com/jp/ja/">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">ZARA</p>
+        <p class="kana">ザラ</p>
+        <p>スペインのインディテックス・グループのブランド。新しい商品が出るペースが速く、デザインに主張のある服が多いのが特徴です。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社ITXジャパン</dd>
+          <dt>価格の目安</dt><dd>ニット 7,990円前後【要確認】</dd>
+          <dt>サイズ</dt><dd>S〜XL【要確認】</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>人とかぶりにくい、トレンド感のある1枚がほしい人。</p>
+        <a class="cta line" href="https://www.zara.com/jp/">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">nano universe</p>
+        <p class="kana">ナノ・ユニバース</p>
+        <p>TSIグループのセレクトショップ。オリジナルの服は、ジャケットのインナーにも使える、きれいめで細身すぎない形が中心です。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>【株式会社ナノ・ユニバース（TSIグループ）要確認】</dd>
+          <dt>価格の目安</dt><dd>カットソー 1万円前後／ニット 1万円台【要確認】</dd>
+          <dt>サイズ</dt><dd>S〜XL（商品による）</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア／ZOZOTOWN</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>仕事にも休みの日にも着られる服を探している人。</p>
+        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">URBAN RESEARCH</p>
+        <p class="kana">アーバンリサーチ</p>
+        <p>オリジナルの服に加えて、アウトドアやスポーツ系のブランドも多く扱うセレクトショップ。落ち着いた色のカジュアルが得意です。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社アーバンリサーチ</dd>
+          <dt>価格の目安</dt><dd>ニット 1万円台〜【要確認】</dd>
+          <dt>サイズ</dt><dd>【公式で確認】</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア／ZOZOTOWN</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>ゆるいカジュアルに、アウトドアの要素を足したい人。</p>
+        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">BEAMS</p>
+        <p class="kana">ビームス</p>
+        <p>日本を代表するセレクトショップの1つ。オリジナルの服から海外ブランド、別注品まで幅広く、定番の形をしっかり作った服が多いです。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社ビームス</dd>
+          <dt>価格の目安</dt><dd>ニット 1万円台前半〜【要確認】</dd>
+          <dt>サイズ</dt><dd>S〜XL（商品による）</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインショップ／ZOZOTOWN【要確認】</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>長く着られる定番に、少しお金をかけたい人。</p>
+        <a class="cta line" href="https://www.beams.co.jp/">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">UNITED TOKYO</p>
+        <p class="kana">ユナイテッドトウキョウ</p>
+        <p>TOKYO BASEのオリジナルブランド。すべて日本で作られていて、少しモード寄りのデザインが特徴です。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社TOKYO BASE</dd>
+          <dt>価格の目安</dt><dd>【公式で確認】</dd>
+          <dt>サイズ</dt><dd>【公式で確認】</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア／ZOZOTOWN</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>きれいめの中に、形や素材で少し個性を出したい人。</p>
+        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+      </div>
+
+
+      <div class="other">
+        <p class="name">STUDIOUS</p>
+        <p class="kana">ステュディオス</p>
+        <p>TOKYO BASEが運営する、日本のブランドを集めたセレクトショップ。20〜30代のファッション好きに向けた、旬の国内ブランドがそろいます。</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社TOKYO BASE</dd>
+          <dt>価格の目安</dt><dd>【公式で確認】</dd>
+          <dt>サイズ</dt><dd>【公式で確認】</dd>
+          <dt>買える所</dt><dd>店舗／公式オンラインストア／ZOZOTOWN【要確認】</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>日本の新しいブランドを、まとめて見比べたい人。</p>
+        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+      </div>
+
+
+    </div>
   </section>
 
-  <!-- ===== 4. 比べる表（後ろに置く） ===== -->
+
+  <!-- 4. 表 -->
   <section class="wrap" id="compare">
     <h2>並べて比べる。</h2>
-    <p class="h2-sub">価格とサイズは【2026年12月】時点の各ブランドの公式サイト・ZOZOTOWNの表示（税込）。</p>
+    <p class="h2-sub">価格とサイズは2026年12月時点の各ブランドの公式サイト・ZOZOTOWNの表示（通常価格・税込）。商品によって変わるので目安として見てください。</p>
     <div class="scroll">
       <table>
         <thead><tr><th>ブランド</th><th>雰囲気</th><th>価格の目安</th><th>サイズ</th><th>買える所</th></tr></thead>
         <tbody>
-          <tr class="me"><th>Parts Lab.</th><td>少しモード寄り</td><td>ニット 5,500円</td><td>【S〜XL】</td><td>ZOZOTOWN</td></tr>
-          <tr><th>UNIQLO</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>GU</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>ZARA</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>nano universe</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>URBAN RESEARCH</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>BEAMS</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>UNITED TOKYO</th><td>少しモード寄り</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
-          <tr><th>STUDIOUS</th><td>少しモード寄り</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr class="me"><th>Parts Lab.</th><td>ゆったりした定番</td><td>ニット 5,500円</td><td>S〜L【要確認】</td><td>ZOZOTOWN</td></tr>
+          <tr><th>UNIQLO</th><td>手ごろな定番</td><td>ニット 2,990円〜</td><td>XS〜4XL</td><td>店舗・公式</td></tr>
+          <tr><th>GU</th><td>手ごろな定番</td><td>ニット 1,990円〜</td><td>XS〜3XL</td><td>店舗・公式</td></tr>
+          <tr><th>ZARA</th><td>トレンド寄り</td><td>ニット 7,990円前後【要確認】</td><td>S〜XL【要確認】</td><td>店舗・公式</td></tr>
+          <tr><th>nano universe</th><td>セレクトショップ</td><td>ニット 1万円台【要確認】</td><td>S〜XL</td><td>店舗・公式・ZOZOTOWN</td></tr>
+          <tr><th>URBAN RESEARCH</th><td>セレクトショップ</td><td>ニット 1万円台〜【要確認】</td><td>【公式で確認】</td><td>店舗・公式・ZOZOTOWN</td></tr>
+          <tr><th>BEAMS</th><td>セレクトショップ</td><td>ニット 1万円台前半〜【要確認】</td><td>S〜XL</td><td>店舗・公式・ZOZOTOWN【要確認】</td></tr>
+          <tr><th>UNITED TOKYO</th><td>少しモード寄り</td><td>【公式で確認】</td><td>【公式で確認】</td><td>店舗・公式・ZOZOTOWN</td></tr>
+          <tr><th>STUDIOUS</th><td>日本ブランドのセレクト</td><td>【公式で確認】</td><td>【公式で確認】</td><td>店舗・公式・ZOZOTOWN【要確認】</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
-  <!-- ===== 5. よくある質問 ===== -->
+
+  <!-- 5. FAQ（構造化データのFAQと同じ文にする） -->
   <section class="narrow" id="faq">
     <h2>よくある質問</h2>
-    <details><summary>通販で服を買うとき、サイズはどう選べばいい？</summary><p>【答え】</p></details>
-    <details><summary>全身そろえるといくらくらい？</summary><p>【答え】</p></details>
-    <details><summary>【質問】</summary><p>【答え】</p></details>
+    <details><summary>通販で服を買うとき、サイズはどう選べばいい？</summary><p>表示のS・M・Lより、商品ページの実寸（身幅・着丈・袖丈、パンツならウエスト・股下・わたり幅）を見て選びます。手持ちの服で「ちょうどいい」と思う1枚を平らに置いて同じ所を測り、数字を比べると失敗が減ります。ゆったりした形の服は、いつものサイズのままで大きめに着られることが多いです。</p></details>
+    <details><summary>全身そろえるといくらくらい？</summary><p>ブランドによって大きく変わります。Parts Lab.でそろえる場合、ニット5,500円とスラックス5,940円で11,440円、冬はショートコート13,200円を足して24,640円が目安です（靴をのぞく・通常価格・税込）。UNIQLOやGUはさらに安く、セレクトショップのオリジナルはニット1枚で1万円をこえることが多いです。</p></details>
+    <details><summary>黒やグレーばかりだと地味にならない？</summary><p>色を増やすより、素材と形で差をつけるのがおすすめです。ざっくり編んだニットやコーデュロイのように表面に凹凸がある素材を1つ入れる、上はゆったり・下は太めなど形に強弱をつける、の2つで、同じ黒でものっぺりしにくくなります。</p></details>
 
-    <!-- 書いた人：運営者を出す -->
+
     <div class="author">
-      <b>【SITE NAME】編集部（株式会社MONO-MART）</b>
+      <b>【サイト名】編集部（株式会社MONO-MART）</b>
       ZOZOTOWNでメンズ・レディースのブランドを運営しています。自社ブランドを紹介する記事には「PR」を表示しています。
     </div>
   </section>
 </main>
 
-<!-- 運営者の表記：消さない -->
+
 <footer class="site-footer">
   <div class="wrap">
-    <a class="logo" href="/">【SITE NAME】</a>
+    <a class="logo" href="/">【サイト名】</a>
     <div><a href="/about/">運営者情報</a><a href="/policy/">編集方針・広告について</a><a href="/contact/">お問い合わせ</a></div>
     <p>運営：株式会社MONO-MART ／ 当サイトには広告（PR）が含まれます。</p>
   </div>
 </footer>
+
 
 </body>
 </html>

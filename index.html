@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<!--
+  着こなしから選ぶブランド記事のひな形 v2（練習用・公開しない）2026-12-15
+  白と黒が基本の、写真を大きく見せる雑誌風。
+  並び：コーデ写真 → 悩み別の選び方 → ブランドカード → 比べる表 → よくある質問
+  ・【 】で囲んだ所を書きかえて使う。
+  ・「PR」の表示と運営者（MONO-MART）の表記は消さない（景品表示法のステマ規制で必須）。
+  ・他社ブランドの写真・文章は勝手に使わない。事実は公式サイトで確かめて書く。
+  ・公開と運用は山際さん側。公開前に「はじめに_公開前チェック」を見る。
+-->
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== SEO：検索結果に出る部分 ===== -->
+<!-- タイトル：検索してほしい言葉を前に。32文字前後まで -->
+<title>20代・30代前半のメンズ服、どこで買う？着こなしから選ぶブランドガイド | 【サイト名】</title>
+<!-- 説明文：検索結果でタイトルの下に出る文。120文字前後 -->
+<meta name="description" content="20代・30代前半のメンズに向けて、コーデの写真からブランドを選べるガイド。細く見せたい・きれいめにしたい・予算をおさえたい、の悩み別に、合うブランドと価格の目安をまとめました。">
+<link rel="canonical" href="https://【サイトのURL】/mens-brand-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="着こなしから選ぶ、20代・30代前半のメンズブランドガイド">
+<meta property="og:description" content="コーデの写真と悩み別に選べるブランドガイド。">
+<meta property="og:image" content="https://【サイトのURL】/img/ogp.jpg">
+
+<!-- 検索エンジン向けの「記事の情報」と「よくある質問」。運営者＝MONO-MART -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "20代・30代前半のメンズ服、どこで買う？着こなしから選ぶブランドガイド",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "author": { "@type": "Organization", "name": "株式会社MONO-MART" },
+      "publisher": { "@type": "Organization", "name": "株式会社MONO-MART" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "通販で服を買うとき、サイズはどう選べばいい？",
+          "acceptedAnswer": { "@type": "Answer", "text": "【答え】" } },
+        { "@type": "Question", "name": "全身そろえるといくらくらい？",
+          "acceptedAnswer": { "@type": "Answer", "text": "【答え】" } }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- 文字（Googleフォント）。ネットにつながっていないときは普段の文字で表示される -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Archivo:wght@500;800&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   色と文字（白と黒が基本。差し色は1つだけ）
+   ========================================================= */
+:root {
+  --ink: #111;          /* 文字・線 */
+  --sub: #6f6f6f;       /* 注記・キャプション */
+  --line: #e4e4e4;      /* 細い罫線 */
+  --paper: #fff;        /* 背景 */
+  --soft: #f5f5f3;      /* 薄い面 */
+  --accent: #c8102e;    /* 差し色（PRのしるし・自社の印だけに使う） */
+  --en: "Archivo", "Helvetica Neue", Arial, sans-serif;           /* 英字 */
+  --jp: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;  /* 日本語 */
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.9 var(--jp); overflow-x: clip; }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+/* =========================================================
+   上の帯：ロゴだけのシンプルな形
+   ========================================================= */
+.site-header { border-bottom: 1px solid var(--ink); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font: 800 22px/1 var(--en); letter-spacing: .04em; text-decoration: none; }
+.site-header nav a { font-size: 13px; text-decoration: none; margin-left: 24px; }
+
+/* =========================================================
+   表紙（写真を大きく。タイトルは写真の下）
+   ========================================================= */
+.cover { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 4px; margin-top: 4px; }
+.cover img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center 20%; height: 100%; }
+.cover img:first-child { grid-row: span 1; }
+.headline { padding: 40px 0 8px; }
+.headline .kicker { font: 500 13px/1 var(--en); letter-spacing: .02em; color: var(--sub); }
+h1 { font-weight: 900; font-size: clamp(24px, 3.4vw, 38px); word-break: keep-all; overflow-wrap: anywhere; line-height: 1.25; margin: 14px 0 18px; letter-spacing: .01em; }
+.byline { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--sub); }
+/* PRの表示：消さない・小さくしすぎない */
+.pr { display: flex; gap: 10px; align-items: flex-start; margin: 22px 0 0; padding: 12px 14px; border: 1px solid var(--ink); font-size: 13px; line-height: 1.7; }
+.pr b { flex: none; background: var(--accent); color: #fff; font: 800 11px/1 var(--en); padding: 5px 7px; letter-spacing: .06em; }
+.lede { font-size: 18px; line-height: 2; margin: 36px 0 0; }
+
+/* =========================================================
+   見出し（大きな太字＋細い線。帯や色の面は使わない）
+   ========================================================= */
+section { padding: 72px 0 0; }
+h2 { font-weight: 900; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.4; margin: 0 0 8px; padding-top: 18px; border-top: 3px solid var(--ink); }
+.h2-sub { color: var(--sub); font-size: 14px; margin: 0 0 28px; }
+h3 { font-weight: 700; font-size: 19px; line-height: 1.5; margin: 0 0 6px; }
+
+/* =========================================================
+   1. コーデの写真（3つ並び。下に使った服と価格）
+   ========================================================= */
+.looks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.look img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center 15%; }
+.look figcaption { padding-top: 10px; font-size: 13px; line-height: 1.7; }
+.look figcaption b { display: block; font-size: 15px; margin-bottom: 4px; }
+.look ul { list-style: none; margin: 0; padding: 0; color: var(--sub); }
+.look li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid var(--line); padding: 3px 0; }
+.look li span:last-child { color: var(--ink); white-space: nowrap; }
+
+/* =========================================================
+   2. 悩み別の選び方（大きな問い→答え→おすすめ）
+   ========================================================= */
+.worries { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--ink); }
+.worry { padding: 22px 22px 24px 0; border-bottom: 1px solid var(--line); }
+.worry + .worry { padding-left: 22px; border-left: 1px solid var(--line); }
+.worry .q { font-weight: 900; font-size: 20px; line-height: 1.45; margin: 0 0 10px; }
+.worry p { font-size: 14px; margin: 0 0 12px; }
+.worry .to { font-size: 13px; font-weight: 700; }
+.worry .to::before { content: "→ "; }
+
+/* =========================================================
+   3. ブランドカード（写真が左、説明が右。交互に入れかえ）
+   ========================================================= */
+.brand { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; align-items: center; padding: 40px 0; border-bottom: 1px solid var(--line); }
+.brand:nth-of-type(even) .pic { order: 2; }
+.brand .pic { display: grid; grid-template-columns: 2fr 1fr; gap: 4px; aspect-ratio: 5 / 4; }
+.brand .pic img { object-fit: cover; object-position: center 20%; height: 100%; min-height: 0; }
+.brand .pic .stack { display: grid; grid-template-rows: 1fr 1fr; gap: 4px; min-height: 0; }
+.brand .ph { aspect-ratio: 4 / 3; background: var(--soft); display: grid; place-items: center; color: var(--sub); font-size: 13px; }
+.brand .name { font: 800 30px/1.1 var(--en); margin: 0; }
+.brand .kana { font-size: 13px; color: var(--sub); margin: 4px 0 14px; }
+.brand .ours { display: inline-block; font-size: 11px; font-weight: 700; color: var(--accent); border: 1px solid var(--accent); padding: 1px 6px; margin-left: 8px; vertical-align: middle; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; font-size: 14px; margin: 16px 0; padding: 12px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); }
+.facts dt { color: var(--sub); }
+.facts dd { margin: 0; }
+.fit { font-size: 14px; margin: 0 0 18px; }
+.fit b { margin-right: 6px; }
+.cta { display: inline-block; padding: 13px 22px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 700; font-size: 14px; }
+.cta::after { content: "  →"; }
+.cta.line { background: none; color: var(--ink); border: 1px solid var(--ink); }
+
+/* 自社商品の小さな並び */
+.minis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 28px 0 0; }
+.mini { text-decoration: none; font-size: 12px; line-height: 1.5; }
+.mini img { aspect-ratio: 5 / 6; object-fit: cover; margin-bottom: 6px; }
+.mini b { display: block; font-size: 14px; }
+
+/* =========================================================
+   4. 比べる表（後ろに置く。罫線は横だけ）
+   ========================================================= */
+.scroll { overflow-x: auto; }
+table { width: 100%; min-width: 600px; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { font-size: 12px; color: var(--sub); font-weight: 500; border-bottom: 2px solid var(--ink); }
+tbody th { font-weight: 700; white-space: nowrap; }
+tr.me th, tr.me td { background: var(--soft); }
+.note { font-size: 12px; color: var(--sub); margin: 10px 0 0; }
+
+/* =========================================================
+   5. よくある質問（押すと開く）
+   ========================================================= */
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; list-style: none; padding: 18px 32px 18px 0; font-weight: 700; position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font: 500 22px/1 var(--en); }
+details[open] summary::after { content: "−"; }
+details p { margin: 0 0 18px; font-size: 15px; }
+
+/* =========================================================
+   書いた人・下の帯（運営者の表記：消さない）
+   ========================================================= */
+.author { margin: 72px 0 0; padding: 24px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); font-size: 14px; }
+.author b { display: block; font-size: 15px; margin-bottom: 4px; }
+.site-footer { margin-top: 80px; background: var(--ink); color: #bbb; font-size: 12px; padding: 40px 0; }
+.site-footer .logo { color: #fff; display: inline-block; margin-bottom: 14px; }
+.site-footer a { color: #fff; margin-right: 18px; }
+
+/* =========================================================
+   スマホ
+   ========================================================= */
+@media (max-width: 760px) {
+  .wrap, .narrow { padding: 0 16px; }
+  .site-header nav { display: none; }
+  .cover { grid-template-columns: 1.4fr 1fr; }
+  .cover img:nth-child(3) { display: none; }
+  .looks, .worries { grid-template-columns: minmax(0, 1fr); }
+  .worry, .worry + .worry { padding: 18px 0; border-left: 0; }
+  .brand { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 28px 0; }
+  .brand:nth-of-type(even) .pic { order: 0; }
+  .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lede { font-size: 16px; }
+  h1 { font-size: 22px; }
+  section { padding-top: 56px; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">【SITE NAME】</a>
+    <nav><a href="/">記事一覧</a><a href="/about/">運営者情報</a><a href="/policy/">編集方針・広告について</a></nav>
+  </div>
+</header>
+
+<main>
+  <!-- ===== 表紙：写真を大きく ===== -->
+  <div class="wrap">
+    <div class="cover">
+      <img src="img/PARco949_8.jpg" alt="黒のショートコートを着た男性">
+      <img src="img/PARkn1128_18.jpg" alt="グレーのニットを着た男性">
+      <img src="img/PARcd964_14.jpg" alt="ベージュのカーディガンを着た男性">
+    </div>
+  </div>
+
+  <article class="narrow">
+    <div class="headline">
+      <div class="kicker">MEN'S BRAND GUIDE ／ 20代・30代前半</div>
+      <!-- 見出しは1ページに1つだけ（h1）。検索してほしい言葉を前に -->
+      <h1>20代・30代前半のメンズ服、どこで買う？<br>着こなしから選ぶブランドガイド</h1>
+      <div class="byline"><span>【SITE NAME】編集部</span><span>公開 2026.12.15</span><span>更新 2026.12.15</span></div>
+      <!-- PRの表示：消さない -->
+      <div class="pr"><b>PR</b><span>この記事には広告（PR）が含まれています。記事は株式会社MONO-MART（Parts Lab.の運営会社）が作成しています。</span></div>
+    </div>
+    <p class="lede">【導入。例：ブランドの名前から探すより、「こういう格好がしたい」から選ぶほうが失敗しません。この記事では、コーデの写真と、よくある悩みから、自分に合うブランドを見つけられるようにまとめました。】</p>
+  </article>
+
+  <!-- ===== 1. コーデの写真 ===== -->
+  <section class="wrap" id="looks">
+    <h2>まずは、着こなしから。</h2>
+    <p class="h2-sub">【この記事で紹介するブランドの服で組んだコーデ。気になる格好から読んでください。】</p>
+    <div class="looks">
+      <figure class="look" style="margin:0">
+        <img src="img/PARjk1403_8.jpg" alt="黒のテーラードジャケットのコーデ">
+        <figcaption><b>【コーデ名：例 黒のジャケットで、きれいめに】</b>
+          <ul><li><span>ジャケット（Parts Lab.）</span><span>8,910円</span></li><li><span>パンツ（Parts Lab.）</span><span>5,940円</span></li></ul>
+        </figcaption>
+      </figure>
+      <figure class="look" style="margin:0">
+        <img src="img/PARpt1717_5.jpg" alt="フレアデニムのコーデ">
+        <figcaption><b>【コーデ名：例 色の落ちたデニムで、ゆるく】</b>
+          <ul><li><span>デニム（Parts Lab.）</span><span>6,600円</span></li><li><span>カーディガン（Parts Lab.）</span><span>7,480円</span></li></ul>
+        </figcaption>
+      </figure>
+      <figure class="look" style="margin:0">
+        <img src="img/PARpt1926_17.jpg" alt="コーデュロイパンツのコーデ">
+        <figcaption><b>【コーデ名：例 冬はコーデュロイで、あたたかく】</b>
+          <ul><li><span>コーデュロイパンツ（Parts Lab.）</span><span>6,930円</span></li><li><span>【他社の服を入れるならここ】</span><span>【　】</span></li></ul>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 2. 悩み別の選び方 ===== -->
+  <section class="wrap" id="worries">
+    <h2>悩みから選ぶ。</h2>
+    <p class="h2-sub">よくある3つの悩みと、それに合うブランド。</p>
+    <div class="worries">
+      <div class="worry">
+        <p class="q">【悩み①：例 細身のパンツが似合わない】</p>
+        <p>【答え。例：太めのパンツに、短めの上を合わせると、足が長く見えます。】</p>
+        <div class="to">Parts Lab.／【ブランド名】</div>
+      </div>
+      <div class="worry">
+        <p class="q">【悩み②：例 きれいめにすると老けて見える】</p>
+        <p>【答え】</p>
+        <div class="to">【ブランド名】／【ブランド名】</div>
+      </div>
+      <div class="worry">
+        <p class="q">【悩み③：例 全身1万円台におさえたい】</p>
+        <p>【答え】</p>
+        <div class="to">【ブランド名】／Parts Lab.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. ブランドカード ===== -->
+  <section class="wrap" id="brands">
+    <h2>ブランドを知る。</h2>
+    <p class="h2-sub">【この記事で紹介するブランドの数：例 9ブランド】。写真と、どんな人に合うか。</p>
+
+    <!-- ここから1ブランド分。複製して増やす（写真の左右は自動で入れかわる） -->
+    <div class="brand">
+      <div class="pic">
+        <img src="img/PARjk1423_8.jpg" alt="黒のダウンジャケットを着た男性">
+        <div class="stack">
+          <img src="img/PARls1052_8.jpg" alt="黒のロンT">
+          <img src="img/PARbg816_17.jpg" alt="ブラウンのレザーショルダーバッグ" style="object-fit:contain;background:#f4f4f4">
+        </div>
+      </div>
+      <div class="text">
+        <p class="name">Parts Lab.<span class="ours">自社ブランド</span></p>
+        <p class="kana">パーツラボ</p>
+        <p>【どんなブランドか2〜3行。例：定番のニットやスラックスを、少しゆったりした形で出しているメンズブランド。黒・グレーが中心で、全身の色をまとめやすい。】</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>株式会社MONO-MART</dd>
+          <dt>価格の目安</dt><dd>ロンT 3,960円／ニット 5,500円／スラックス 5,940円</dd>
+          <dt>サイズ</dt><dd>【S〜XL】</dd>
+          <dt>買える所</dt><dd>ZOZOTOWN</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>【例：黒やグレーで、落ち着いた格好をしたい人】</p>
+        <a class="cta" href="【ZOZOのブランドページURL】">ZOZOTOWNで見る</a>
+      </div>
+    </div>
+    <!-- 1ブランド分ここまで -->
+
+    <div class="brand">
+      <div class="pic" style="display:block;aspect-ratio:auto"><div class="ph">【写真：使ってよい写真だけ。無ければ写真なしでよい】</div></div>
+      <div class="text">
+        <p class="name">UNIQLO</p>
+        <p class="kana">ユニクロ</p>
+        <p>【どんなブランドか。公式サイトで確かめた事実だけ書く。】</p>
+        <dl class="facts">
+          <dt>運営</dt><dd>【公式で確認】</dd>
+          <dt>価格の目安</dt><dd>【公式で確認】</dd>
+          <dt>サイズ</dt><dd>【公式で確認】</dd>
+        </dl>
+        <p class="fit"><b>合う人</b>【　】</p>
+        <a class="cta line" href="【公式サイトのURL】">公式サイトを見る</a>
+      </div>
+    </div>
+
+    <!-- Parts Lab.の商品をもう少し見せる -->
+    <div class="minis">
+      <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARkn1128_18.jpg" alt="ベーシックニットプルオーバー">ベーシックニットプルオーバー<b>5,500円</b></a>
+      <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARpt1719_8.jpg" alt="ベーシックバギースラックス">ベーシックバギースラックス<b>5,940円</b></a>
+      <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARco949_8.jpg" alt="ウールメルトンショートコート">ウールメルトンショートコート<b>13,200円</b></a>
+      <a class="mini" href="【ZOZOの商品URL】"><img src="img/PARcd964_14.jpg" alt="ローゲージ クルーネックカーディガン">ローゲージ クルーネックカーディガン<b>7,480円</b></a>
+    </div>
+    <p class="note">Parts Lab.の価格は通常価格（税込）。公開前にZOZOTOWNの表示で確かめる。</p>
+  </section>
+
+  <!-- ===== 4. 比べる表（後ろに置く） ===== -->
+  <section class="wrap" id="compare">
+    <h2>並べて比べる。</h2>
+    <p class="h2-sub">価格とサイズは【2026年12月】時点の各ブランドの公式サイト・ZOZOTOWNの表示（税込）。</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>ブランド</th><th>雰囲気</th><th>価格の目安</th><th>サイズ</th><th>買える所</th></tr></thead>
+        <tbody>
+          <tr class="me"><th>Parts Lab.</th><td>少しモード寄り</td><td>ニット 5,500円</td><td>【S〜XL】</td><td>ZOZOTOWN</td></tr>
+          <tr><th>UNIQLO</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>GU</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>ZARA</th><td>手ごろな定番</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>nano universe</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>URBAN RESEARCH</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>BEAMS</th><td>セレクトショップ</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>UNITED TOKYO</th><td>少しモード寄り</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+          <tr><th>STUDIOUS</th><td>少しモード寄り</td><td>【公式で確認】</td><td>【公式で確認】</td><td>【　】</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===== 5. よくある質問 ===== -->
+  <section class="narrow" id="faq">
+    <h2>よくある質問</h2>
+    <details><summary>通販で服を買うとき、サイズはどう選べばいい？</summary><p>【答え】</p></details>
+    <details><summary>全身そろえるといくらくらい？</summary><p>【答え】</p></details>
+    <details><summary>【質問】</summary><p>【答え】</p></details>
+
+    <!-- 書いた人：運営者を出す -->
+    <div class="author">
+      <b>【SITE NAME】編集部（株式会社MONO-MART）</b>
+      ZOZOTOWNでメンズ・レディースのブランドを運営しています。自社ブランドを紹介する記事には「PR」を表示しています。
+    </div>
+  </section>
+</main>
+
+<!-- 運営者の表記：消さない -->
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="logo" href="/">【SITE NAME】</a>
+    <div><a href="/about/">運営者情報</a><a href="/policy/">編集方針・広告について</a><a href="/contact/">お問い合わせ</a></div>
+    <p>運営：株式会社MONO-MART ／ 当サイトには広告（PR）が含まれます。</p>
+  </div>
+</footer>
+
+</body>
+</html>
